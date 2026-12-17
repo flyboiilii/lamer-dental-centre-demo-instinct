@@ -83,7 +83,7 @@
           host.appendChild(fig);
         });
         if (note && data.note) note.textContent = data.note;
-        if (host.parentNode) host.parentNode.hidden = false;
+        ba.hidden = false;
       })
       .catch(function () { /* the slot stays as built */ });
   }

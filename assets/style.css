@@ -61,6 +61,7 @@
 *{margin:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-block-start:84px}
 html.is-locked{overflow:hidden}
+html.is-loading{background:var(--ink)}
 body{
   font-family:var(--sans);font-size:var(--fs-body);line-height:var(--lh-body);
   font-weight:400;color:var(--slate);background:var(--paper);

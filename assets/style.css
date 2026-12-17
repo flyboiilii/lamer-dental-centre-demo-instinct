@@ -314,7 +314,7 @@ a:hover .arrow{transform:translateX(3px)}
 .case-hero .case-cell img{aspect-ratio:16/11}
 .case-strip{display:flex;gap:1rem;overflow-x:auto;margin-block-start:1rem;padding-block-end:.55rem;
   scroll-snap-type:x proximity;scrollbar-width:thin}
-.case-strip .case-pair{flex:0 0 clamp(230px,26vw,310px);scroll-snap-align:start}
+.case-strip .case-pair{flex:0 0 clamp(260px,30vw,370px);scroll-snap-align:start}
 .case-strip .case-cell figcaption{font-size:.6rem;inset-inline-start:.4rem;bottom:.4rem}
 
 /* ---------- visit: what to send them ---------- */

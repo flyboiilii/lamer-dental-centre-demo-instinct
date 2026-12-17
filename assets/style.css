@@ -301,3 +301,5 @@ a:hover .arrow{transform:translateX(3px)}
   .hd__in{block-size:60px}
   .hero__ph img{aspect-ratio:5/4}
 }
+
+.nw{white-space:nowrap}

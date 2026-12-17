@@ -206,7 +206,7 @@ a:hover .arrow{transform:translateX(3px)}
 @media (min-width:760px){.shots{grid-template-columns:1.35fr .65fr;align-items:start}}
 .shots img{border-radius:22px;inline-size:100%;object-fit:cover}
 .shots .s1 img{aspect-ratio:3/2}
-.shots .s2 img{aspect-ratio:1/1}
+.shots .s2 img{aspect-ratio:3/2}
 
 /* ---------- night band ---------- */
 .night{margin-block-start:var(--gap);background:var(--ink);color:#E9E9F2;padding-block:clamp(48px,7vw,88px)}

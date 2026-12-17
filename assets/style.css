@@ -322,5 +322,7 @@ a:hover .arrow{transform:translateX(3px)}
   border:1px solid var(--line);border-radius:16px;background:var(--paper-2)}
 .send__h{font-family:var(--serif);font-size:1.06rem;color:var(--ink);margin:0 0 10px}
 :lang(ar) .send__h{font-family:"Amiri",var(--serif)}
-.send__l{margin:0;padding-inline-start:1.15em;display:grid;gap:7px;font-size:.95rem;line-height:1.55;color:var(--slate)}
+.send__l{margin:0;padding-inline-start:1.6em;list-style:decimal;display:grid;gap:7px;font-size:.95rem;line-height:1.55;color:var(--slate)}
+.send__l li{padding-inline-start:.15em}
+.send__l li::marker{color:var(--indigo);font-variant-numeric:tabular-nums}
 .send .cap{margin-block-start:10px}

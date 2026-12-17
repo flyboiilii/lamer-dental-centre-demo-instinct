@@ -62,29 +62,4 @@
     }
   }
 
-  // Before/after slot. The illustration component drops a manifest at
-  // assets/beforeafter.json: {pairs:[{before,after,alt}], note:"..."}.
-  // Until it exists the section keeps its heading and its disclosure line only.
-  var ba = document.querySelector('[data-ba]');
-  if (ba && window.fetch) {
-    fetch(ba.getAttribute('data-ba'), { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        if (!data || !data.pairs || !data.pairs.length) return;
-        var host = ba.querySelector('.ba__pairs');
-        var note = ba.querySelector('.ba__cap');
-        if (!host) return;
-        host.innerHTML = '';
-        data.pairs.forEach(function (p) {
-          var fig = document.createElement('figure');
-          fig.className = 'ba__pair';
-          fig.innerHTML = '<img src="' + p.after + '" alt="' + (p.alt || '') +
-            '" width="1000" height="750" loading="lazy" decoding="async">';
-          host.appendChild(fig);
-        });
-        if (note && data.note) note.textContent = data.note;
-        ba.hidden = false;
-      })
-      .catch(function () { /* the slot stays as built */ });
-  }
 })();

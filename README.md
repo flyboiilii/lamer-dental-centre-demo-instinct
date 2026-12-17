@@ -64,12 +64,19 @@ photography anywhere on the page.
 
 ## The before-and-after section
 
-The section exists on both routes with its heading and its disclosure line
-("Illustrations, not this clinic's patients"). The pairs are not built here: the
-component is being produced separately. The slot reads a manifest at
-`assets/beforeafter.json` (`{pairs:[{before,after,alt}], note}`) and mounts the
-pairs when it exists; until then the section keeps its heading and the
-disclosure, and no images.
+The shared before/after section, installed as specified: six pairs in `ba/`
+(`case-01` to `case-06`, before and after, 1200x900 webp), rendered with the
+shared `.case-gallery` / `.case-pair` / `.case-cell` markup and CSS, labels
+"Before" and "After" (قبل / بعد on the Arabic route), images eager rather than
+lazy, and the required illustration line under the grid:
+"These images are illustrations of typical treatment outcomes. They are not
+photographs of this clinic's own patients." (Arabic: «هذه الصور توضيحية لنتائج
+علاج نموذجية، وليست صوراً لمرضى هذه العيادة.»)
+
+The pairs were copied from the shared set published at
+`https://flyboiilii.github.io/z-clinics/ba/`; nothing was generated here. The
+page is static HTML rather than the shared Next tree, so the component's markup
+and the three CSS rules were ported rather than its React source.
 
 ## Motion
 

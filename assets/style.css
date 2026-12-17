@@ -235,13 +235,15 @@ a:hover .arrow{transform:translateX(3px)}
 .quote__tr span{display:block;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-block-end:6px}
 :lang(ar) .quote__tr span{letter-spacing:0;font-size:.82rem}
 
-/* ---------- before / after slot ---------- */
+/* ---------- before / after: shared component ---------- */
 .ba{margin-block-start:var(--gap)}
-.ba__pairs{display:grid;gap:clamp(16px,2.4vw,24px);margin-block-start:clamp(24px,3vw,34px)}
-@media (min-width:760px){.ba__pairs{grid-template-columns:1fr 1fr}}
-.ba__pair{border-radius:20px;overflow:hidden;background:var(--paper-2)}
-.ba__pair img{inline-size:100%;aspect-ratio:4/3;object-fit:cover}
-.ba__cap{margin-block-start:14px;font-size:var(--fs-xs);color:var(--muted);max-inline-size:64ch}
+.case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem;margin-block-start:2.5rem}
+@media (max-width:640px){.case-gallery{grid-template-columns:1fr}}
+.case-pair{border-radius:18px;overflow:hidden;background:var(--line);gap:2px;display:grid;margin:0}
+.case-cell{position:relative;background:#fff}
+.case-cell img{inline-size:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.case-cell figcaption{position:absolute;inset-inline-start:.55rem;bottom:.55rem;padding:.18rem .5rem;border-radius:999px;background:rgba(12,14,18,.62);color:#fff;font-size:.68rem;backdrop-filter:blur(4px)}
+.case-note{margin-block-start:1.15rem;font-size:.82rem;line-height:1.6;color:var(--muted);max-inline-size:56ch}
 
 /* ---------- visit ---------- */
 .visit{margin-block-start:var(--gap)}
@@ -253,7 +255,7 @@ a:hover .arrow{transform:translateX(3px)}
 .hours dd{color:var(--ink);font-size:.95rem;font-variant-numeric:tabular-nums}
 .hours .closed dd{color:var(--muted)}
 .hrs{unicode-bidi:isolate}
-.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;display:inline-block}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
 .det{display:grid;gap:18px;align-content:start}
 .det__row{display:grid;gap:3px}
 .det__k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}

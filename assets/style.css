@@ -105,6 +105,9 @@ html.js.is-loading .loader__in{display:flex;flex-direction:column;align-items:ce
 html.js.is-loading .loader__line{transition:transform .62s cubic-bezier(.4,0,.2,1) .06s}
 html.is-ready .loader__line{transform:scaleX(1)}
 html.is-done .loader{transform:translateY(-100%);opacity:0;pointer-events:none}
+/* If the script never executes, the loader still clears: no JS required. */
+@keyframes loaderLift{to{transform:translateY(-100%);opacity:0;visibility:hidden}}
+html.js.is-loading:not(.is-done) .loader{animation:loaderLift .7s cubic-bezier(.76,0,.24,1) 2s forwards}
 
 /* ---------- header ---------- */
 .hd{position:sticky;inset-block-start:0;z-index:60;background:rgba(251,250,246,.88);
